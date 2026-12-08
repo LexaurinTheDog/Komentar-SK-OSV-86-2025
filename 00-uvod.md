@@ -15,7 +15,7 @@
 
 ## Systematika zákona
 
-Zákon má štyri články. Čl. I obsahuje samotnú úpravu ochrany svedka, ktorá sa nečlení na časti, ale na skupiny ustanovení so spoločnými nadpismi:
+Zákon má päť článkov. Čl. I obsahuje samotnú úpravu ochrany svedka, ktorá sa nečlení na časti, ale na skupiny ustanovení so spoločnými nadpismi:
 
 1. **Základné ustanovenia (§ 1, § 2).** Predmet úpravy, zásady subsidiarity, dobrovoľnosti a absencie právneho nároku, vzťah ku krátkodobej ochrane iných osôb podľa osobitného predpisu (§ 1); definície ohrozeného svedka, chráneného svedka a programu ochrany, vrátane okruhu trestných činov, pri ktorých program prichádza do úvahy (§ 2).
 2. **Začatie ochrany (§ 3 – § 6).** Návrh na začatie programu ochrany a jeho náležitosti (§ 3), zloženie a rokovanie komisie, kvórum a lehota na rozhodnutie (§ 4), predbežné vykonávanie programu pri bezprostrednom ohrození (§ 5) a prechod od rozhodnutia komisie k vykonávaniu programu so súhlasom svedka (§ 6).
